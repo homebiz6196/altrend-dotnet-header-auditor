@@ -36,6 +36,25 @@ Built using C#, Windows Forms and .NET 10, the application runs locally without 
 |X-XSS-Protection|Legacy browser filter review|
 |Set-Cookie|Individual cookie security attributes|
 
+## Application Screenshots
+
+### Main Application Interface
+
+![Main Application Interface](screenshots/main-interface.png)
+
+### Security Assessment Results
+
+![Security Assessment Results](screenshots/security-assessment.png)
+
+### Response Headers and Redirect History
+
+![Response Headers](screenshots/response-headers.png)
+
+### Exported HTML Assessment Report
+
+![HTML Assessment Report](screenshots/html-report.png)
+
+
 ## System requirements
 
 * Windows with support for .NET 10.
